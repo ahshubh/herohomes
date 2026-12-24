@@ -13,7 +13,6 @@ Before going live:
 
 1. Deploy the enquiry script: [docs/LEADS-SETUP.md](docs/LEADS-SETUP.md)
 2. Set `VITE_SITE_URL` in `.env` to the real domain, then rebuild
-3. If a vector logo is supplied, set it as `brand.logo` in `src/content.ts`
 
 The map in `src/data/map.ts` is generated from OpenStreetMap by `scripts/build-map.py`.
 

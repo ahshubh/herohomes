@@ -6,10 +6,6 @@
 
 export const brand = {
   name: 'Hero Homes',
-  /** The supplied logo with its white ground removed by scripts/make-logo.mjs. Original: Hero Homes Logo/. */
-  logo: '/images/hero-homes-logo.webp',
-  /** Same artwork with the black ink in white, for dark scenes. */
-  logoOnDark: '/images/hero-homes-logo-on-dark.webp',
 };
 
 export const whatsapp = 'https://wa.me/message/HK2HYA5PZKEDF1';

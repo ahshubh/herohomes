@@ -74,9 +74,8 @@ export function Header() {
 
       <header ref={header} data-tone="dark" data-filled="false" data-open={open} className="site-header fixed inset-x-0 top-0 z-50">
         <div className="gutter flex h-[4.5rem] items-center justify-between gap-6">
-          <a href="#top" onClick={() => setOpen(false)} className="site-logo">
-            <img src={brand.logoOnDark} alt={brand.name} width={640} height={352} />
-            <img src={brand.logo} alt="" width={640} height={352} className="on-light" />
+          <a href="#top" onClick={() => setOpen(false)} className="wide text-lg leading-none font-medium tracking-[-0.03em] whitespace-nowrap">
+            {brand.name}
           </a>
           <nav aria-label="Primary" className="hidden items-center gap-8 lg:flex">
             {nav.map((n) => (
