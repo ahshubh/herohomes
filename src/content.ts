@@ -1,0 +1,67 @@
+/**
+ * Every project fact on the page. Sources: the supplied price list and
+ * highlights images, and the client brief. See docs/PROJECT-FACTS.md before
+ * changing or adding a claim.
+ */
+
+export const brand = {
+  name: 'Hero Homes',
+  /** The supplied logo with its white ground removed by scripts/make-logo.mjs. Original: Hero Homes Logo/. */
+  logo: '/images/hero-homes-logo.webp',
+  /** Same artwork with the black ink in white, for dark scenes. */
+  logoOnDark: '/images/hero-homes-logo-on-dark.webp',
+};
+
+export const whatsapp = 'https://wa.me/message/HK2HYA5PZKEDF1';
+
+export const nav = [
+  {label: 'Overview', href: '#overview'},
+  {label: 'Residences', href: '#residences'},
+  {label: 'Amenities', href: '#amenities'},
+  {label: 'Location', href: '#location'},
+  {label: 'Price & Plans', href: '#pricing'},
+];
+
+export type Residence = {name: string; sizes: number[]; config: '2 BHK' | '3 BHK'};
+
+export const residences: Residence[] = [
+  {name: '2 BHK / 2 BHK + Study', sizes: [1225, 1440], config: '2 BHK'},
+  // The supplied price list repeats the unit name where this size should be.
+  {name: '3 BHK + 3 Toilets', sizes: [], config: '3 BHK'},
+  {name: '3 BHK + Study', sizes: [1925], config: '3 BHK'},
+  {name: '3 BHK + Servant', sizes: [2100], config: '3 BHK'},
+];
+
+export const sizeLabel = (r: Residence) =>
+  r.sizes.length ? `${r.sizes.map((s) => s.toLocaleString('en-IN')).join(' / ')} sq. ft.` : 'Size on request';
+
+export const amenities = [
+  {name: 'Gym', image: 'gym', alt: 'Bright gym with mats, treadmill and free weights beside tall windows'},
+  {name: 'Gardens', image: 'gardens', alt: 'Formal garden with clipped hedges, flower beds and a fountain'},
+  {name: 'Outdoor games', image: 'outdoor-games', alt: 'Players contesting a basketball on an outdoor court'},
+  {name: 'Indoor games', image: 'indoor-games', alt: 'Children playing board games and cards at a table'},
+  {name: 'Parking', image: 'parking', alt: 'Cars parked in a covered car park'},
+  {name: 'Security', image: 'security', alt: 'Security guard with a radio watching a wall of monitors'},
+  {name: 'CCTV', image: 'cctv', alt: 'White CCTV camera mounted on a wall'},
+  {name: 'Wi-Fi', image: 'wi-fi', alt: ''},
+];
+
+export const gallery = [
+  {image: 'towers', w: 1672, h: 941, alt: 'Residential towers above a clubhouse, pool and lawn at sunset', caption: 'Towers and gardens'},
+  {image: 'clubhouse', w: 1679, h: 937, alt: 'Glass-walled clubhouse glowing beside a curved pool at dusk', caption: 'Clubhouse and pool'},
+];
+
+/**
+ * Close crops of the two gallery images, unretouched. `full` is the gallery
+ * index each one opens. `drift` is how far it moves, in screen heights.
+ */
+export const details = [
+  {image: 'balconies', w: 500, h: 625, full: 0, from: 'bottom', drift: 0.22, caption: 'Stacked balconies', ratio: 'aspect-[4/5]', place: 'col-span-5 lg:col-span-4 lg:col-start-8'},
+  {image: 'glazing', w: 710, h: 290, full: 0, from: 'left', drift: 0.06, caption: 'Clubhouse glazing at sunset', ratio: 'aspect-[9/4]', place: 'col-span-6 lg:col-span-7'},
+  {image: 'loungers', w: 600, h: 560, full: 1, from: 'top', drift: 0.3, caption: 'Poolside terrace', ratio: 'aspect-[15/14]', place: 'col-span-5 col-start-2 lg:col-span-4 lg:col-start-9'},
+  {image: 'pool', w: 860, h: 467, full: 1, from: 'right', drift: 0.12, caption: 'Evening reflections', ratio: 'aspect-[11/6]', place: 'col-span-6 lg:col-span-6 lg:col-start-2'},
+  {image: 'garden', w: 772, h: 341, full: 0, from: 'left', drift: 0.2, caption: 'Garden paths', ratio: 'aspect-[9/4]', place: 'col-span-6 lg:col-span-5 lg:col-start-8'},
+] as const;
+
+export const interests = ['Price List', 'Apartment Details', 'Priority EOI', 'Site Visit', 'Callback'] as const;
+export type Interest = (typeof interests)[number];
