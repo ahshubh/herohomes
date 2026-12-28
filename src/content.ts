@@ -52,12 +52,13 @@ export const amenityIndex = [
   {group: 'Everyday', items: ['EV charging']},
 ];
 
-/** The guide also gives 20 minutes to Jewar airport. Left out: the road is about 48 km. */
+/** The airport time is the client's, 28 December 2026. The guide's 20 minutes was too short for a 48 km road. */
 export const travelTimes = [
   {place: 'Eastern Peripheral Expressway', minutes: 1},
   {place: 'Boraki Multi-Modal Hub', minutes: 5},
   {place: 'Yamuna Expressway', minutes: 10},
   {place: 'Pari Chowk', minutes: 10},
+  {place: 'Noida International Airport, Jewar', minutes: 40},
 ];
 
 export const amenities = [
