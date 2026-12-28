@@ -31,6 +31,35 @@ export const residences: Residence[] = [
 export const sizeLabel = (r: Residence) =>
   r.sizes.length ? `${r.sizes.map((s) => s.toLocaleString('en-IN')).join(' / ')} sq. ft.` : 'Size on request';
 
+/** From the campaign guide supplied on 28 December 2026. */
+export const price = {preLaunch: '₹9,500', launch: '₹14,000', from: '₹1.15 crore'};
+
+export const glance = [
+  {value: price.preLaunch, label: 'per sq. ft. pre-launch price'},
+  {value: price.launch, label: 'per sq. ft. stated launch price'},
+  {value: '17', label: 'acres of development'},
+  {value: '8', label: 'residential towers'},
+  {value: 'G+30', label: 'floors per tower'},
+  {value: '80%', label: 'open green space'},
+  {value: '2 & 3', label: 'BHK apartments'},
+  {value: '50+', label: 'lifestyle amenities'},
+];
+
+export const amenityIndex = [
+  {group: 'Clubhouse and pools', items: ['Grand clubhouse', 'Swimming pool', 'Kids’ pool', 'Jacuzzi']},
+  {group: 'Gardens', items: ['Butterfly garden', 'Hammock garden', 'Reflexology path']},
+  {group: 'Sport', items: ['Pickleball court', 'Basketball court', 'Squash court', 'Cricket pitch', 'Cycle tracks']},
+  {group: 'Everyday', items: ['EV charging']},
+];
+
+/** The guide also gives 20 minutes to Jewar airport. Left out: the road is about 48 km. */
+export const travelTimes = [
+  {place: 'Eastern Peripheral Expressway', minutes: 1},
+  {place: 'Boraki Multi-Modal Hub', minutes: 5},
+  {place: 'Yamuna Expressway', minutes: 10},
+  {place: 'Pari Chowk', minutes: 10},
+];
+
 export const amenities = [
   {name: 'Gym', image: 'gym', alt: 'Bright gym with mats, treadmill and free weights beside tall windows'},
   {name: 'Gardens', image: 'gardens', alt: 'Formal garden with clipped hedges, flower beds and a fountain'},

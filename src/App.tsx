@@ -1,9 +1,12 @@
 import {useEffect, useState} from 'react';
 import {Amenities} from './components/Amenities';
+import {AmenityIndex} from './components/AmenityIndex';
 import {Clubhouse} from './components/Clubhouse';
+import {Connectivity} from './components/Connectivity';
 import {Details} from './components/Details';
 import {Enquiry, type Prefill} from './components/Enquiry';
 import {Footer} from './components/Footer';
+import {Glance} from './components/Glance';
 import {Header} from './components/Header';
 import {Hero} from './components/Hero';
 import {Location} from './components/Location';
@@ -35,11 +38,14 @@ export default function App() {
       <Header key={`header-${mode}`} />
       <main id="main">
         <Hero key={`hero-${mode}`} onAsk={setPrefill} />
+        <Glance key={`glance-${mode}`} />
         <Clubhouse key={`clubhouse-${mode}`} />
         <Amenities />
-        <Residences onAsk={setPrefill} />
+        <AmenityIndex key={`amenity-index-${mode}`} />
+        <Residences key={`residences-${mode}`} onAsk={setPrefill} />
         <Details key={`details-${mode}`} />
         <Location key={`location-${mode}`} />
+        <Connectivity key={`connectivity-${mode}`} />
         <Scale key={`scale-${mode}`} />
         <Pricing key={`pricing-${mode}`} onAsk={setPrefill} />
         <Enquiry prefill={prefill} />

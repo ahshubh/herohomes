@@ -25,7 +25,7 @@ function Layer({name, alt = ''}: {name: 'sky' | 'skyline' | 'near'; alt?: string
   );
 }
 
-const LINES = ['Approximately', '17.5 acres, set', 'aside for living'];
+const LINES = ['Approximately', '17 acres, set', 'aside for living'];
 
 export function Hero({onAsk}: {onAsk: Ask}) {
   const el = {

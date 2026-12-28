@@ -3,10 +3,10 @@ import {easeOut, range} from '../lib/math';
 import {useScene} from '../lib/scroll';
 
 /**
- * 17.5 acres inside 747, true to scale. The camera then flies into the small
+ * 17 acres inside 747, true to scale. The camera then flies into the small
  * square until its light fills the screen and becomes the page that follows.
  */
-const RATIO = Math.sqrt(17.5 / 747);
+const RATIO = Math.sqrt(17 / 747);
 // Where the small square's centre sits inside the large one.
 const CX = 0.3;
 const CY = 0.62;
@@ -37,7 +37,7 @@ export function Scale() {
   });
 
   return (
-    <section ref={root} data-tone="dark" aria-label="17.5 acres within a 747-acre township" className="relative bg-ink motion-safe:h-[300svh] max-lg:motion-safe:h-[230svh]">
+    <section ref={root} data-tone="dark" aria-label="17 acres within a 747-acre township" className="relative bg-ink motion-safe:h-[300svh] max-lg:motion-safe:h-[230svh]">
       <div className="stage grid place-items-center py-20 motion-safe:py-0">
         <div ref={world} className="relative aspect-square w-[min(84vw,72svh)] short:w-[21rem] [container-type:inline-size]" style={{transformOrigin: `${CX * 100}% ${CY * 100}%`}}>
           <div ref={outline} className="absolute inset-0 border border-mist" />
@@ -52,7 +52,7 @@ export function Scale() {
             style={{width: `${RATIO * 100}%`, height: `${RATIO * 100}%`, left: `${(CX - RATIO / 2) * 100}%`, top: `${(CY - RATIO / 2) * 100}%`}}
           />
           <div ref={small} className="absolute" style={{left: `${(CX + RATIO / 2) * 100 + 4}%`, top: `${(CY - RATIO / 2) * 100}%`}}>
-            <p className="wide text-[max(1.5rem,6cqw)] leading-none tracking-[-0.04em]">17<span className="mx-[0.07em]">.</span>5 acres</p>
+            <p className="wide text-[max(1.5rem,6cqw)] leading-none tracking-[-0.04em]">17 acres</p>
             <p className="mt-2 text-mist max-sm:max-w-[13ch] max-sm:text-sm">Hero Homes, approximately</p>
           </div>
         </div>
