@@ -35,7 +35,7 @@ export function Pricing({onAsk}: {onAsk: Ask}) {
             <h2 id="pricing-title" className="wide text-title font-[350]">
               Price list
             </h2>
-            <p className="mt-6 max-w-[34ch] text-lead">Homes start from an indicative {price.from}. Ask for the complete list to see the price of each home.</p>
+            <p className="mt-6 max-w-[34ch] text-lead">Homes at Hero Homes DMIC start from an indicative {price.from}. Ask for the complete list to see the price of each home.</p>
             <a href="#enquiry" onClick={() => onAsk({interestedIn: 'Price List'})} className="btn mt-8 bg-night text-white hover:bg-clay max-sm:w-full">
               Request Complete Price List
             </a>

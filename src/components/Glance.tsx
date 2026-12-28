@@ -67,7 +67,7 @@ export function Glance() {
               width={1149}
               height={1368}
               loading="lazy"
-              alt="Illustration of four residential towers around a lit clubhouse, swimming pools, courts and gardens at sunset"
+              alt="Illustration for Hero Homes DMIC, Greater Noida: four residential towers around a lit clubhouse, swimming pools, courts and gardens at sunset"
               className="h-auto w-full short:h-full short:object-cover short:object-[50%_52%] origin-top max-lg:origin-center lg:motion-reduce:h-full lg:motion-reduce:object-cover lg:motion-safe:origin-top-left"
             />
             <div ref={caption} className="absolute inset-x-0 bottom-0 bg-linear-to-t from-night/90 to-transparent pt-40 lg:motion-safe:opacity-0">
@@ -83,7 +83,7 @@ export function Glance() {
           <h2 id="glance-title" className="wide text-[clamp(2.1rem,3.5vw,4.25rem)] leading-none font-[350] tracking-[-0.035em]">
             Project at a glance
           </h2>
-          <p className="mt-5 max-w-[42ch] text-lead text-mist">A Singapore-inspired design, with residential towers set among landscaped gardens.</p>
+          <p className="mt-5 max-w-[42ch] text-lead text-mist">The Hero Homes project in Greater Noida: a Singapore-inspired design, with towers set among landscaped gardens.</p>
           <dl className="mt-9 grid grid-cols-2 gap-x-6 gap-y-7 lg:mt-[5svh] lg:gap-x-8 lg:gap-y-[3.2svh]">
             {glance.map((g, i) => (
               <div

@@ -95,9 +95,12 @@ export const details = [
 /** Answers repeat facts already on the page. Nothing here may go further than they do. */
 export const questions = [
   {q: 'What is Hero Homes DMIC?', a: 'Hero Homes DMIC is another name people use for Hero Homes at Global Business City: a planned residential project of 2 and 3 BHK apartments on about 17 acres in Greater Noida. DMIC stands for Delhi-Mumbai Industrial Corridor.'},
-  {q: 'Where is Hero Homes Global Business City?', a: 'It is in the 747-acre DMIC Integrated Industrial Township in Greater Noida, Uttar Pradesh, near Boraki and the Eastern Peripheral Expressway. Pari Chowk is about 10 minutes away by road and Noida International Airport at Jewar about 40 minutes.'},
+  {q: 'Where is Hero Homes Global Business City?', a: 'It is in the 747-acre DMIC Integrated Industrial Township Greater Noida (IITGN), Uttar Pradesh, near Boraki and the Eastern Peripheral Expressway. Pari Chowk is about 10 minutes away by road and Noida International Airport at Jewar about 40 minutes.'},
+  {q: 'Who is the developer?', a: 'Hero Homes is the residential brand of Hero Realty. Hero Realty announced this Greater Noida project in July 2026.'},
   {q: 'What is the price at Hero Homes DMIC, Greater Noida?', a: 'The indicative pre-launch price is ₹9,500 per sq. ft., with homes from about ₹1.15 crore. The stated launch price is ₹14,000 per sq. ft. Prices can change, so have the price of your apartment confirmed in writing.'},
   {q: 'What apartment sizes are planned?', a: 'The 2 BHK is 1,225 sq. ft. and the 2 BHK + Study is 1,440 sq. ft. The 3 BHK + Study is 1,925 sq. ft. and the 3 BHK + Servant is 2,100 sq. ft. A 3 BHK with three toilets is also planned; ask us for its size.'},
+  {q: 'Can I get the floor plan, price list and payment plan?', a: 'Ask us with the enquiry form or on WhatsApp and tell us which apartment you want. We will share the price list, and the floor plan and payment plan once the developer has released them.'},
+  {q: 'When is possession?', a: 'We have no confirmed possession date for the Hero Homes project in Greater Noida. The date to rely on is the one in its UP RERA registration.'},
   {q: 'Is the project registered with UP RERA?', a: 'Ask for the project’s UP RERA registration number and check it yourself at up-rera.in before you book or pay anything.'},
   {q: 'How do I arrange a site visit?', a: 'Send the enquiry form below or message us on WhatsApp. We are an independent marketing partner, not the developer.'},
 ];
