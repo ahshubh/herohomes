@@ -14,6 +14,7 @@ import {Pricing} from './components/Pricing';
 import {Questions} from './components/Questions';
 import {Residences} from './components/Residences';
 import {Scale} from './components/Scale';
+import {Welcome} from './components/Welcome';
 import {WhatsApp} from './components/WhatsApp';
 import {STILL, startScroll} from './lib/scroll';
 
@@ -54,6 +55,7 @@ export default function App() {
       </main>
       <Footer key={`footer-${mode}`} />
       <WhatsApp />
+      <Welcome />
     </>
   );
 }

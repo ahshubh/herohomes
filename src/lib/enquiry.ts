@@ -31,6 +31,24 @@ export function validate(e: Enquiry): Errors {
 const ENDPOINT = import.meta.env.VITE_LEAD_ENDPOINT as string;
 const TIMEOUT_MS = 30_000;
 
+// Whether this browser has already sent an enquiry, so the opening form can stay away.
+// Storage is unavailable in some private windows. The form then simply opens again.
+const SENT = 'enquiry-sent';
+export function alreadySent(): boolean {
+  try {
+    return localStorage.getItem(SENT) === '1';
+  } catch {
+    return false;
+  }
+}
+function rememberSent(): void {
+  try {
+    localStorage.setItem(SENT, '1');
+  } catch {
+    /* see above */
+  }
+}
+
 /**
  * Resolves only when the server says the row was saved. Anything else throws:
  * network failure, a non-200, an HTML error page, or a reply without success: true.
@@ -59,7 +77,7 @@ export async function submitEnquiry(e: Enquiry, website: string): Promise<void> 
   });
   if (!res.ok) throw new Error(`Lead endpoint returned ${res.status}`);
   const data: unknown = await res.json();
-  if (typeof data === 'object' && data !== null && 'success' in data && data.success === true) return;
+  if (typeof data === 'object' && data !== null && 'success' in data && data.success === true) return rememberSent();
   const reason = typeof data === 'object' && data !== null && 'message' in data ? String(data.message) : 'no reason given';
   throw new Error(`Lead endpoint did not confirm the save: ${reason}`);
 }

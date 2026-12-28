@@ -185,6 +185,16 @@
 @keyframes wa-ring { 0% { opacity: 0.7; transform: scale(1); } 9%, 100% { opacity: 0; transform: scale(1.75); } }
 @keyframes wa-nod { 0%, 8%, 100% { transform: none; } 2% { transform: rotate(-9deg); } 4% { transform: rotate(7deg); } 6% { transform: rotate(-3deg); } }
 
+/* The form that opens with the website: the same pair of doors as the opening picture. */
+.welcome::backdrop { background: rgb(12 16 24 / 0.72); }
+@media (prefers-reduced-motion: no-preference) {
+  .welcome { animation: doors-in 0.9s cubic-bezier(0.75, 0, 0.15, 1) both; }
+  .welcome::backdrop { animation: fade-in 0.6s ease-out both; }
+  .welcome-picture { animation: settle 2s cubic-bezier(0.2, 0.7, 0.1, 1) both; }
+}
+@keyframes doors-in { from { clip-path: inset(0 50%); } to { clip-path: inset(0); } }
+@keyframes fade-in { from { opacity: 0; } }
+
 .reel { scrollbar-width: none; }
 .reel::-webkit-scrollbar { display: none; }
 

@@ -8,7 +8,7 @@ export type Ask = (p: Prefill) => void;
 const EMPTY: Values = {customerName: '', mobileNumber: '', emailAddress: '', preferredConfiguration: '', budgetRange: '', interestedIn: '', consent: false};
 type Status = 'idle' | 'sending' | 'saved' | 'failed';
 
-function Field({id, label, error, hint, children}: {id: string; label: string; error?: string; hint?: string; children: ReactNode}) {
+export function Field({id, label, error, hint, children}: {id: string; label: string; error?: string; hint?: string; children: ReactNode}) {
   return (
     <div>
       <label htmlFor={id} className="block font-medium text-mist">
