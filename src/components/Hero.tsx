@@ -81,7 +81,7 @@ export function Hero({onAsk}: {onAsk: Ask}) {
               <div ref={el.title} className="gutter absolute inset-x-0 top-[15svh] md:top-[17svh] short:top-[4.25rem]">
                 <h1 className="title-rise">
                   <span className="wide block text-[clamp(2.9rem,7.1vw,9.5rem)] leading-[0.95] font-[350] tracking-[-0.05em] whitespace-nowrap">Hero Homes</span>{' '}
-                  <span className="mt-3 block text-[clamp(1.0625rem,1.55vw,1.75rem)] leading-snug max-[359px]:text-base md:mt-5 short:mt-2">Global Business City, Greater Noida</span>
+                  <span className="mt-3 block text-[clamp(1.0625rem,1.55vw,1.75rem)] leading-snug max-[389px]:text-[0.95rem] max-[359px]:text-[0.84rem] md:mt-5 short:mt-2">Global Business City, DMIC, Greater Noida</span>
                 </h1>
               </div>
               <div ref={el.skyline} className="absolute inset-0 origin-[60%_85%]">

@@ -11,6 +11,7 @@ import {Header} from './components/Header';
 import {Hero} from './components/Hero';
 import {Location} from './components/Location';
 import {Pricing} from './components/Pricing';
+import {Questions} from './components/Questions';
 import {Residences} from './components/Residences';
 import {Scale} from './components/Scale';
 import {WhatsApp} from './components/WhatsApp';
@@ -48,6 +49,7 @@ export default function App() {
         <Connectivity key={`connectivity-${mode}`} />
         <Scale key={`scale-${mode}`} />
         <Pricing key={`pricing-${mode}`} onAsk={setPrefill} />
+        <Questions key={`questions-${mode}`} />
         <Enquiry prefill={prefill} />
       </main>
       <Footer key={`footer-${mode}`} />
