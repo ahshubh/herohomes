@@ -8,7 +8,10 @@ export const brand = {
   name: 'Hero Homes',
 };
 
-export const whatsapp = 'https://wa.me/message/HK2HYA5PZKEDF1';
+/** The message a visitor finds ready to send. WhatsApp shows *text* in bold. */
+const whatsappMessage =
+  'Hello, I am interested in the *Hero Homes project at Global Business City, Greater Noida*. I would like to know more about the project, including its offerings, pricing, and availability. Kindly get in touch with me at your earliest convenience.';
+export const whatsapp = `https://wa.me/919999972004?text=${encodeURIComponent(whatsappMessage)}`;
 
 export const nav = [
   {label: 'Overview', href: '#overview'},
